@@ -1,0 +1,554 @@
+[
+ {
+  "image": "nouvelle_01_A.jpg",
+  "target": {
+   "numero": "FAC-2026-04117",
+   "date": "2026-09-14",
+   "date_echeance": "2026-10-14",
+   "mode_paiement": "Chèque",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Orphéa Matériel SARL",
+    "adresse": "14, rue Ibn Khaldoun",
+    "ville": "Tétouan"
+   },
+   "client": {
+    "nom": "Clinique Nérolia",
+    "adresse": "51, rue des Amandiers",
+    "ville": "Kénitra"
+   },
+   "lignes": [
+    {
+     "designation": "Agrafeuse métallique",
+     "quantite": 12,
+     "prix_unitaire_ht": 48.5,
+     "montant_ht": 582.0
+    },
+    {
+     "designation": "Tableau blanc 120 x 90",
+     "quantite": 3,
+     "prix_unitaire_ht": 615.0,
+     "montant_ht": 1845.0
+    },
+    {
+     "designation": "Boîte d'archives",
+     "quantite": 40,
+     "prix_unitaire_ht": 17.25,
+     "montant_ht": 690.0
+    }
+   ],
+   "total_ht": 3117.0,
+   "taux_tva": 20,
+   "montant_tva": 623.4,
+   "total_ttc": 3740.4
+  },
+  "brut": "{\"numero\":\"FAC-2026-04117\",\"date\":\"2026-09-14\",\"date_echeance\":\"2026-10-14\",\"mode_paiement\":\"Chèque\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Orphée Matériel SARL\",\"adresse\":\"14, rue Ibn Khaidoun\",\"ville\":\"Tétouan\"},\"client\":{\"nom\":\"Clinique Nérolia\",\"adresse\":\"51, rue des Amandiers\",\"ville\":\"Kénitra\"},\"lignes\":[{\"designation\":\"Agrafeuse métallique\",\"quantite\":12,\"prix_unitaire_ht\":48.5,\"montant_ht\":582.0},{\"designation\":\"Tableau blanc 120 x 90\",\"quantite\":3,\"prix_unitaire_ht\":615.0,\"montant_ht\":1845.0},{\"designation\":\"Boîte d'archives\",\"quantite\":40,\"prix_unitaire_ht\":17.25,\"montant_ht\":690.0}],\"total_ht\":3117.0,\"taux_tva\":20,\"montant_tva\":623.4,\"total_ttc\":3740.4}",
+  "prediction": {
+   "numero": "FAC-2026-04117",
+   "date": "2026-09-14",
+   "date_echeance": "2026-10-14",
+   "mode_paiement": "Chèque",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Orphée Matériel SARL",
+    "adresse": "14, rue Ibn Khaidoun",
+    "ville": "Tétouan"
+   },
+   "client": {
+    "nom": "Clinique Nérolia",
+    "adresse": "51, rue des Amandiers",
+    "ville": "Kénitra"
+   },
+   "lignes": [
+    {
+     "designation": "Agrafeuse métallique",
+     "quantite": 12,
+     "prix_unitaire_ht": 48.5,
+     "montant_ht": 582.0
+    },
+    {
+     "designation": "Tableau blanc 120 x 90",
+     "quantite": 3,
+     "prix_unitaire_ht": 615.0,
+     "montant_ht": 1845.0
+    },
+    {
+     "designation": "Boîte d'archives",
+     "quantite": 40,
+     "prix_unitaire_ht": 17.25,
+     "montant_ht": 690.0
+    }
+   ],
+   "total_ht": 3117.0,
+   "taux_tva": 20,
+   "montant_tva": 623.4,
+   "total_ttc": 3740.4
+  },
+  "strict": true,
+  "coupe": false
+ },
+ {
+  "image": "nouvelle_02_A.jpg",
+  "target": {
+   "numero": "FAC-2026-04118",
+   "date": "2026-11-02",
+   "date_echeance": "2026-12-17",
+   "mode_paiement": "Virement",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Zellija Fournitures SA",
+    "adresse": "302, avenue Al Qods",
+    "ville": "Settat"
+   },
+   "client": {
+    "nom": "Institut Safran",
+    "adresse": "9, place du Marché",
+    "ville": "Béni Mellal"
+   },
+   "lignes": [
+    {
+     "designation": "Vidéoprojecteur LED",
+     "quantite": 2,
+     "prix_unitaire_ht": 4875.9,
+     "montant_ht": 9751.8
+    },
+    {
+     "designation": "Câble réseau 5 m",
+     "quantite": 25,
+     "prix_unitaire_ht": 36.4,
+     "montant_ht": 910.0
+    },
+    {
+     "designation": "Pointeur laser",
+     "quantite": 6,
+     "prix_unitaire_ht": 129.0,
+     "montant_ht": 774.0
+    },
+    {
+     "designation": "Écran de projection",
+     "quantite": 1,
+     "prix_unitaire_ht": 1890.0,
+     "montant_ht": 1890.0
+    }
+   ],
+   "total_ht": 13325.8,
+   "taux_tva": 20,
+   "montant_tva": 2665.16,
+   "total_ttc": 15990.96
+  },
+  "brut": "{\"numero\":\"FAC-2026-04118\",\"date\":\"2026-11-02\",\"date_echeance\":\"2026-12-17\",\"mode_paiement\":\"Virement\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Zellija Fournitures SA\",\"adresse\":\"302, avenue Al Qods\",\"ville\":\"Settat\"},\"client\":{\"nom\":\"Institut Safran\",\"adresse\":\"9, place du Marché\",\"ville\":\"Béni Mellal\"},\"lignes\":[{\"designation\":\"Vidéoprojecteur LED\",\"quantite\":2,\"prix_unitaire_ht\":4875.9,\"montant_ht\":9751.8},{\"designation\":\"Câble réseau 5 m\",\"quantite\":25,\"prix_unitaire_ht\":36.4,\"montant_ht\":910.0},{\"designation\":\"Pointeur laser\",\"quantite\":6,\"prix_unitaire_ht\":129.0,\"montant_ht\":774.0},{\"designation\":\"Écran de projection\",\"quantite\":1,\"prix_unitaire_ht\":1890.0,\"montant_ht\":1890.0}],\"total_ht\":13325.8,\"taux_tva\":20,\"montant_tva\":2665.16,\"total_ttc\":15990.96}",
+  "prediction": {
+   "numero": "FAC-2026-04118",
+   "date": "2026-11-02",
+   "date_echeance": "2026-12-17",
+   "mode_paiement": "Virement",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Zellija Fournitures SA",
+    "adresse": "302, avenue Al Qods",
+    "ville": "Settat"
+   },
+   "client": {
+    "nom": "Institut Safran",
+    "adresse": "9, place du Marché",
+    "ville": "Béni Mellal"
+   },
+   "lignes": [
+    {
+     "designation": "Vidéoprojecteur LED",
+     "quantite": 2,
+     "prix_unitaire_ht": 4875.9,
+     "montant_ht": 9751.8
+    },
+    {
+     "designation": "Câble réseau 5 m",
+     "quantite": 25,
+     "prix_unitaire_ht": 36.4,
+     "montant_ht": 910.0
+    },
+    {
+     "designation": "Pointeur laser",
+     "quantite": 6,
+     "prix_unitaire_ht": 129.0,
+     "montant_ht": 774.0
+    },
+    {
+     "designation": "Écran de projection",
+     "quantite": 1,
+     "prix_unitaire_ht": 1890.0,
+     "montant_ht": 1890.0
+    }
+   ],
+   "total_ht": 13325.8,
+   "taux_tva": 20,
+   "montant_tva": 2665.16,
+   "total_ttc": 15990.96
+  },
+  "strict": true,
+  "coupe": false
+ },
+ {
+  "image": "nouvelle_03_B.jpg",
+  "target": {
+   "numero": "AB/26-0381",
+   "date": "2026-08-05",
+   "date_echeance": "2026-09-04",
+   "mode_paiement": "Virement",
+   "devise": "EUR",
+   "fournisseur": {
+    "nom": "Atelier Brévanne SAS",
+    "adresse": "8 bis, quai de l'Écluse",
+    "ville": "Nantes"
+   },
+   "client": {
+    "nom": "Hôtel du Phare",
+    "adresse": "27, allée des Goélands",
+    "ville": "La Rochelle"
+   },
+   "lignes": [
+    {
+     "designation": "Lampe de chevet",
+     "quantite": 18,
+     "prix_unitaire_ht": 42.9,
+     "montant_ht": 772.2
+    },
+    {
+     "designation": "Fauteuil en rotin",
+     "quantite": 4,
+     "prix_unitaire_ht": 236.75,
+     "montant_ht": 947.0
+    },
+    {
+     "designation": "Miroir ovale",
+     "quantite": 9,
+     "prix_unitaire_ht": 88.2,
+     "montant_ht": 793.8
+    }
+   ],
+   "total_ht": 2513.0,
+   "taux_tva": 10,
+   "montant_tva": 251.3,
+   "total_ttc": 2764.3
+  },
+  "brut": "{\"numero\":\"AB/26-0381\",\"date\":\"2026-08-05\",\"date_echeance\":\"2026-09-04\",\"mode_paiement\":\"Virement\",\"devise\":\"EUR\",\"fournisseur\":{\"nom\":\"Atelier Brévanne SAS\",\"adresse\":\"8 bis, quai de l’Écluse\",\"ville\":\"Nantes\"},\"client\":{\"nom\":\"Hôtel du Phare\",\"adresse\":\"27, allée des Goélands\",\"ville\":\"La Rochelle\"},\"lignes\":[{\"designation\":\"Lampe de chevet\",\"quantite\":18,\"prix_unitaire_ht\":42.9,\"montant_ht\":772.2},{\"designation\":\"Fauteuil en rotin\",\"quantite\":4,\"prix_unitaire_ht\":236.75,\"montant_ht\":947.0},{\"designation\":\"Miroir ovale\",\"quantite\":9,\"prix_unitaire_ht\":88.2,\"montant_ht\":793.8}],\"total_ht\":2513.0,\"taux_tva\":10,\"montant_tva\":251.3,\"total_ttc\":2764.3}",
+  "prediction": {
+   "numero": "AB/26-0381",
+   "date": "2026-08-05",
+   "date_echeance": "2026-09-04",
+   "mode_paiement": "Virement",
+   "devise": "EUR",
+   "fournisseur": {
+    "nom": "Atelier Brévanne SAS",
+    "adresse": "8 bis, quai de l’Écluse",
+    "ville": "Nantes"
+   },
+   "client": {
+    "nom": "Hôtel du Phare",
+    "adresse": "27, allée des Goélands",
+    "ville": "La Rochelle"
+   },
+   "lignes": [
+    {
+     "designation": "Lampe de chevet",
+     "quantite": 18,
+     "prix_unitaire_ht": 42.9,
+     "montant_ht": 772.2
+    },
+    {
+     "designation": "Fauteuil en rotin",
+     "quantite": 4,
+     "prix_unitaire_ht": 236.75,
+     "montant_ht": 947.0
+    },
+    {
+     "designation": "Miroir ovale",
+     "quantite": 9,
+     "prix_unitaire_ht": 88.2,
+     "montant_ht": 793.8
+    }
+   ],
+   "total_ht": 2513.0,
+   "taux_tva": 10,
+   "montant_tva": 251.3,
+   "total_ttc": 2764.3
+  },
+  "strict": true,
+  "coupe": false
+ },
+ {
+  "image": "nouvelle_04_B.jpg",
+  "target": {
+   "numero": "AB/26-0397",
+   "date": "2026-10-12",
+   "date_echeance": "2026-11-11",
+   "mode_paiement": "Carte bancaire",
+   "devise": "EUR",
+   "fournisseur": {
+    "nom": "Atelier Brévanne SAS",
+    "adresse": "8 bis, quai de l'Écluse",
+    "ville": "Nantes"
+   },
+   "client": {
+    "nom": "Hôtel du Phare",
+    "adresse": "27, allée des Goélands",
+    "ville": "La Rochelle"
+   },
+   "lignes": [
+    {
+     "designation": "Guide touristique",
+     "quantite": 60,
+     "prix_unitaire_ht": 11.35,
+     "montant_ht": 681.0
+    },
+    {
+     "designation": "Carnet de voyage",
+     "quantite": 35,
+     "prix_unitaire_ht": 7.8,
+     "montant_ht": 273.0
+    }
+   ],
+   "total_ht": 954.0,
+   "taux_tva": 5.5,
+   "montant_tva": 52.47,
+   "total_ttc": 1006.47
+  },
+  "brut": "{\"numero\":\"AB/26-0397\",\"date\":\"2026-10-12\",\"date_echeance\":\"2026-11-11\",\"mode_paiement\":\"Carte bancaire\",\"devise\":\"EUR\",\"fournisseur\":{\"nom\":\"Atelier Brévanne SAS\",\"adresse\":\"8 bis, quai de l’Écluse\",\"ville\":\"Nantes\"},\"client\":{\"nom\":\"Hôtel du Phare\",\"adresse\":\"27, allée des Goélands\",\"ville\":\"La Rochelle\"},\"lignes\":[{\"designation\":\"Guide touristique\",\"quantite\":60,\"prix_unitaire_ht\":11.35,\"montant_ht\":681.0},{\"designation\":\"Carnet de voyage\",\"quantite\":35,\"prix_unitaire_ht\":7.8,\"montant_ht\":273.0}],\"total_ht\":954.0,\"taux_tva\":5.5,\"montant_tva\":52.47,\"total_ttc\":1006.47}",
+  "prediction": {
+   "numero": "AB/26-0397",
+   "date": "2026-10-12",
+   "date_echeance": "2026-11-11",
+   "mode_paiement": "Carte bancaire",
+   "devise": "EUR",
+   "fournisseur": {
+    "nom": "Atelier Brévanne SAS",
+    "adresse": "8 bis, quai de l’Écluse",
+    "ville": "Nantes"
+   },
+   "client": {
+    "nom": "Hôtel du Phare",
+    "adresse": "27, allée des Goélands",
+    "ville": "La Rochelle"
+   },
+   "lignes": [
+    {
+     "designation": "Guide touristique",
+     "quantite": 60,
+     "prix_unitaire_ht": 11.35,
+     "montant_ht": 681.0
+    },
+    {
+     "designation": "Carnet de voyage",
+     "quantite": 35,
+     "prix_unitaire_ht": 7.8,
+     "montant_ht": 273.0
+    }
+   ],
+   "total_ht": 954.0,
+   "taux_tva": 5.5,
+   "montant_tva": 52.47,
+   "total_ttc": 1006.47
+  },
+  "strict": true,
+  "coupe": false
+ },
+ {
+  "image": "nouvelle_05_C.jpg",
+  "target": {
+   "numero": "FAC-2026-05230",
+   "date": "2026-07-21",
+   "date_echeance": "2026-08-20",
+   "mode_paiement": "Espèces",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Orphéa Matériel SARL",
+    "adresse": "14, rue Ibn Khaldoun",
+    "ville": "Tétouan"
+   },
+   "client": {
+    "nom": "Institut Safran",
+    "adresse": "9, place du Marché",
+    "ville": "Béni Mellal"
+   },
+   "lignes": [
+    {
+     "designation": "Agrafeuse métallique",
+     "quantite": 7,
+     "prix_unitaire_ht": 48.5,
+     "montant_ht": 339.5
+    },
+    {
+     "designation": "Chaise pliante",
+     "quantite": 16,
+     "prix_unitaire_ht": 214.6,
+     "montant_ht": 3433.6
+    },
+    {
+     "designation": "Horloge murale",
+     "quantite": 5,
+     "prix_unitaire_ht": 97.8,
+     "montant_ht": 489.0
+    }
+   ],
+   "total_ht": 4262.1,
+   "taux_tva": 14,
+   "montant_tva": 596.69,
+   "total_ttc": 4858.79
+  },
+  "brut": "{\"numero\":\"FAC-2026-05230\",\"date\":\"2026-07-21\",\"date_echeance\":\"2026-08-20\",\"mode_paiement\":\"Espèces\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Orphéa Matériel SARL\",\"adresse\":\"14, rue Ibn Khaldoun\",\"ville\":\"Tétouan\"},\"client\":{\"nom\":\"Institut Safran\",\"adresse\":\"9, place du Marché\",\"ville\":\"Béli Mellal\"},\"lignes\":[{\"designation\":\"Agrafeuse métallique\",\"quantite\":7,\"prix_unitaire_ht\":48.5,\"montant_ht\":339.5},{\"designation\":\"Chaise plante\",\"quantite\":16,\"prix_unitaire_ht\":214.6,\"montant_ht\":3433.6},{\"designation\":\"Horloge murale\",\"quantite\":5,\"prix_unitaire_ht\":97.8,\"montant_ht\":489.0}],\"total_ht\":4262.1,\"taux_tva\":14,\"montant_tva\":596.69,\"total_ttc\":4858.79}",
+  "prediction": {
+   "numero": "FAC-2026-05230",
+   "date": "2026-07-21",
+   "date_echeance": "2026-08-20",
+   "mode_paiement": "Espèces",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Orphéa Matériel SARL",
+    "adresse": "14, rue Ibn Khaldoun",
+    "ville": "Tétouan"
+   },
+   "client": {
+    "nom": "Institut Safran",
+    "adresse": "9, place du Marché",
+    "ville": "Béli Mellal"
+   },
+   "lignes": [
+    {
+     "designation": "Agrafeuse métallique",
+     "quantite": 7,
+     "prix_unitaire_ht": 48.5,
+     "montant_ht": 339.5
+    },
+    {
+     "designation": "Chaise plante",
+     "quantite": 16,
+     "prix_unitaire_ht": 214.6,
+     "montant_ht": 3433.6
+    },
+    {
+     "designation": "Horloge murale",
+     "quantite": 5,
+     "prix_unitaire_ht": 97.8,
+     "montant_ht": 489.0
+    }
+   ],
+   "total_ht": 4262.1,
+   "taux_tva": 14,
+   "montant_tva": 596.69,
+   "total_ttc": 4858.79
+  },
+  "strict": true,
+  "coupe": false
+ },
+ {
+  "image": "nouvelle_06_C.jpg",
+  "target": {
+   "numero": "FAC-2026-05231",
+   "date": "2026-12-01",
+   "date_echeance": "2026-12-31",
+   "mode_paiement": "Chèque",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Zellija Fournitures SA",
+    "adresse": "302, avenue Al Qods",
+    "ville": "Settat"
+   },
+   "client": {
+    "nom": "Clinique Nérolia",
+    "adresse": "51, rue des Amandiers",
+    "ville": "Kénitra"
+   },
+   "lignes": [
+    {
+     "designation": "Tablette graphique",
+     "quantite": 3,
+     "prix_unitaire_ht": 1349.5,
+     "montant_ht": 4048.5
+    },
+    {
+     "designation": "Lampe d'architecte",
+     "quantite": 11,
+     "prix_unitaire_ht": 268.3,
+     "montant_ht": 2951.3
+    },
+    {
+     "designation": "Boîte d'archives",
+     "quantite": 28,
+     "prix_unitaire_ht": 17.25,
+     "montant_ht": 483.0
+    },
+    {
+     "designation": "Pointeur laser",
+     "quantite": 2,
+     "prix_unitaire_ht": 129.0,
+     "montant_ht": 258.0
+    },
+    {
+     "designation": "Étagère modulable",
+     "quantite": 4,
+     "prix_unitaire_ht": 742.0,
+     "montant_ht": 2968.0
+    }
+   ],
+   "total_ht": 10708.8,
+   "taux_tva": 14,
+   "montant_tva": 1499.23,
+   "total_ttc": 12208.03
+  },
+  "brut": "{\"numero\":\"FAC-2026-05231\",\"date\":\"2026-12-01\",\"date_echeance\":\"2026-12-31\",\"mode_paiement\":\"Chèque\",\"devise\":\"MAD\",\"fournisseur\":{\"nom\":\"Zellija Fournitures SA\",\"adresse\":\"302, avenue Al Qods\",\"ville\":\"Settat\"},\"client\":{\"nom\":\"Clinique Nérolia\",\"adresse\":\"51, rue des Amandiers\",\"ville\":\"Kénitra\"},\"lignes\":[{\"designation\":\"Tablette graphique\",\"quantite\":3,\"prix_unitaire_ht\":1349.5,\"montant_ht\":4048.5},{\"designation\":\"Lampe d'architecte\",\"quantite\":11,\"prix_unitaire_ht\":268.3,\"montant_ht\":2951.3},{\"designation\":\"Boîte d'archives\",\"quantite\":28,\"prix_unitaire_ht\":17.25,\"montant_ht\":483.0},{\"designation\":\"Pointeur laser\",\"quantite\":2,\"prix_unitaire_ht\":129.0,\"montant_ht\":258.0},{\"designation\":\"Étagère modulable\",\"quantite\":4,\"prix_unitaire_ht\":742.0,\"montant_ht\":2968.0}],\"total_ht\":10708.8,\"taux_tva\":14,\"montant_tva\":1499.23,\"total_ttc\":12208.03}",
+  "prediction": {
+   "numero": "FAC-2026-05231",
+   "date": "2026-12-01",
+   "date_echeance": "2026-12-31",
+   "mode_paiement": "Chèque",
+   "devise": "MAD",
+   "fournisseur": {
+    "nom": "Zellija Fournitures SA",
+    "adresse": "302, avenue Al Qods",
+    "ville": "Settat"
+   },
+   "client": {
+    "nom": "Clinique Nérolia",
+    "adresse": "51, rue des Amandiers",
+    "ville": "Kénitra"
+   },
+   "lignes": [
+    {
+     "designation": "Tablette graphique",
+     "quantite": 3,
+     "prix_unitaire_ht": 1349.5,
+     "montant_ht": 4048.5
+    },
+    {
+     "designation": "Lampe d'architecte",
+     "quantite": 11,
+     "prix_unitaire_ht": 268.3,
+     "montant_ht": 2951.3
+    },
+    {
+     "designation": "Boîte d'archives",
+     "quantite": 28,
+     "prix_unitaire_ht": 17.25,
+     "montant_ht": 483.0
+    },
+    {
+     "designation": "Pointeur laser",
+     "quantite": 2,
+     "prix_unitaire_ht": 129.0,
+     "montant_ht": 258.0
+    },
+    {
+     "designation": "Étagère modulable",
+     "quantite": 4,
+     "prix_unitaire_ht": 742.0,
+     "montant_ht": 2968.0
+    }
+   ],
+   "total_ht": 10708.8,
+   "taux_tva": 14,
+   "montant_tva": 1499.23,
+   "total_ttc": 12208.03
+  },
+  "strict": true,
+  "coupe": false
+ }
+]

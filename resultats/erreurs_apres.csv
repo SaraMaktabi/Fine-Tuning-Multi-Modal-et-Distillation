@@ -1,0 +1,4 @@
+image,champ,type,attendu,prédit
+images/facture_00281.jpg,lignes.prix_unitaire_ht,nombre mal lu,1138.5,138.5
+images/facture_00142.jpg,client.adresse,accent ou casse,"39, avenue des Cèdres","39, avenue des Cédres"
+images/facture_00142.jpg,lignes.prix_unitaire_ht,nombre mal lu,469.8,489.8
